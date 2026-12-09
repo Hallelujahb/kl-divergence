@@ -1,7 +1,6 @@
 # Symmetric KL divergence as a feature selector
 
-This project implements a feature selector based on the symmetric Kullback-Leibler divergence between the class-conditional distributions of each feature, and studies when its scores can be trusted. It was written for the iCog AI internship assignment on KL divergence.
-
+This project implements a feature selector based on the symmetric Kullback-Leibler divergence between the class-conditional distributions of each feature, and studies when its scores can be trusted.
 ## Contents
 
 - `klsel.py` contains the library. `estimate_distributions`, `symmetric_kl` and `rank_features` use numpy and pandas only. The module also holds the permutation noise floor, binned mutual information, k-nearest-neighbour and kernel density estimators, redundancy-aware selection, the synthetic datasets and the KL-regularised policy.
